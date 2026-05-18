@@ -1,7 +1,1 @@
-RELATORIO
-
-O conflito aconteceu porque dois integrantes alteraram a mesma linha do arquivo filmes.php.
-O grupo resolveu o problema manualmente, analisando as duas versoes do codigo.
-Todas as contribuicoes importantes foram mantidas no arquivo final.
-Os marcadores de conflito foram removidos antes de finalizar o merge.
-O GitHub ajudou a organizar forks, branches, commits e pull requests sem perder alteracoes.
+tentei fazer o fork com outra conta minha 
