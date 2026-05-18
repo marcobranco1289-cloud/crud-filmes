@@ -33,8 +33,26 @@ $valor = $editar !== '' && isset($filmes[$editar]) ? $filmes[$editar] : '';
 <head>
     <meta charset="UTF-8">
     <title>CRUD Filmes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1d3557, #457b9d);
+            color: #222;
+            min-height: 100vh;
+            margin: 0;
+            padding: 40px;
+        }
+        main {
+            background: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
 </head>
 <body>
+<main>
     <h1>CRUD Filmes</h1>
 
     <ul>
@@ -55,5 +73,6 @@ $valor = $editar !== '' && isset($filmes[$editar]) ? $filmes[$editar] : '';
             <a href="filmes.php">Cancelar</a>
         <?php endif; ?>
     </form>
+</main>
 </body>
 </html>
